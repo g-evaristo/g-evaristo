@@ -1,7 +1,6 @@
 ## Olá! Meu nome é Gabriel Evaristo, professor de tecnologia! 👨‍💻
 
-- 🔭 Atuo como professor no Curso Técnico em Desenvolvimento de Sistemas no SENAI e
-- 🔭 Atuo como professor no curso de Bacharelado em Ciência da Computação na UNIFEOB.  
+- 🔭 Atuo como professor no Curso Técnico em Desenvolvimento de Sistemas no SENAI
 - 🌱 Estou cursando Mestrado em Ciência da Computação na área de Sistemas e Métodos Computacionais. Minha pesquisa é focada em Inteligência Computacional, Processamento de Imagens e Visão Computacional.  
 
 ---
